@@ -5,20 +5,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=your-github-AbyssalzoneDuo&label=Recruits&color=d0dfb6&style=plastic&abbreviated=true&base=21000">
-</p>
-
- </p>
-<p align="center">
-  $${\color{#ffeb88}⊹ ࣪ ˖꒰ঌ}$$ $${\color{#e8e59e}· · ─ ·ʚ᯽ɞ· ─ · ·}$$ $${\color{#d0dfb6}໒꒱.⋆˚࿔}$$
-ㅤ</br>
-</p>
-
-
- </p>
-<p align="center">
-  $${\color{#ffeb88}Mal}$$  $${\color{#e8e59e}or}$$  $${\color{#d0dfb6}Zero}$$  $${\color{#b9d9ce}!!}$$
-ㅤ</br>
-</p>
+</>
 
 </p>
 <p align="center">
