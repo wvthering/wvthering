@@ -1,10 +1,10 @@
 
   <p align="center">
-  <img width="350" height="350" src="https://file.garden/aitxhC9ZEFuXuKr-/tumblr_616575796e13acce62658449085d48be_b2c09feb_500%20(1).png">
+  <img width="350" height="350" src="https://64.media.tumblr.com/412b450e257c92894c7828ada29453d1/9bbd424dde6ced78-8d/s400x600/1aa0c9274251df781443e3e7e566090dff8ae6e6.pnj"
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=your-github-AbyssalzoneDuo&label=Recruits&color=d0dfb6&style=plastic&abbreviated=true&base=21000">
+  <img src="https://komarev.com/ghpvc/?username=your-github-AbyssalzoneDuo&label=Recruits&color=c3836f&style=plastic&abbreviated=true&base=21000">
 </>
 
 </p>
@@ -14,16 +14,9 @@
   <a href= "https://en.pronouns.page/@Fallingsouls"> prnspge </a> ! 
   <br>
 
-  </p>
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31gia4wndtbhppdifsh3knyzus7e&cover_image=false&theme=novatorem&show_offline=true&background_color=43232d&interchange=false&profanity=false&hide_remaster=false&bar_color=852020&bar_color_cover=false">
-  </a>
-</p>
-
  </p>
 <p align="center">
-  $${\color{#ffeb88}⊹ ࣪ ˖꒰ঌ}$$ $${\color{#e8e59e}· · ─ ·ʚ᯽ɞ· ─ · ·}$$ $${\color{#d0dfb6}໒꒱.⋆˚࿔}$$
+  $${\color{#c3836f}⊹ ࣪ ˖꒰ঌ}$$ $${\color{#a54849}· · ─ ·ʚ᯽ɞ· ─ · ·}$$ $${\color{#51373b}໒꒱.⋆˚࿔}$$
 ㅤ</br>
 </p>
 
@@ -35,7 +28,7 @@
 
 
    <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=18&pause=1000&color=4F6A82&width=435&lines=Just+a+weapon" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=18&pause=1000&color=51373b&width=435&lines=Just+a+weapon" alt="Typing SVG" /></a>
 </p>
 
   
